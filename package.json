@@ -1,0 +1,30 @@
+{
+  "name": "iyf-s10-week-10-denzelanyiko3-source",
+  "version": "1.0.0",
+  "description": "- **Name:** Denzel Anyiko\r - **GitHub:** [@denzelanyiko3-source](https://github.com/denzelanyiko3-source)\r - **Date:** April 22, 2026",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/denzelanyiko3-source/iyf-s10-week-10-denzelanyiko3-source.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/denzelanyiko3-source/iyf-s10-week-10-denzelanyiko3-source/issues"
+  },
+  "homepage": "https://github.com/denzelanyiko3-source/iyf-s10-week-10-denzelanyiko3-source#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.5.0"
+  }
+}
